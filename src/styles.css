@@ -1,0 +1,11 @@
+body { font: 14px/1.45 system-ui, sans-serif; margin: 16px; max-width: 900px; color: #300; background: #fff3f3; }
+h1 { font-size: 20px; }
+h2 { font-size: 15px; margin: 18px 0 6px; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { margin: 3px 0; }
+button { padding: 4px 8px; font: inherit; cursor: pointer; text-align: left; }
+button.target { background: #fff176; border: 3px solid #e65100; font-weight: 700; }
+code { font: 12px ui-monospace, monospace; }
+.note { padding: 8px 12px; border-radius: 6px; background: #eef1f5; }
+.messages { font: 11px ui-monospace, monospace; max-height: 160px; overflow: auto; }
+iframe { border: 1px solid #c3ccd8; }

@@ -1,0 +1,6 @@
+{
+  "local": { "label": "Local widget", "host": "https://localhost:2090" },
+  "test": { "label": "Test environment", "host": "https://testing-sync.ecal.com" },
+  "stage": { "label": "Stage", "host": "https://staging-sync.ecal.com" },
+  "prod": { "label": "Production", "host": "https://sync.ecal.com" }
+}

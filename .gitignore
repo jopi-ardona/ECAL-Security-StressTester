@@ -1,0 +1,4 @@
+node_modules/
+dist/
+public/sites.local.json
+.DS_Store
